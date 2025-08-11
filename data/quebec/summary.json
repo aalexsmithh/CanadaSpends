@@ -1,0 +1,10 @@
+{
+  "name": "Quebec",
+  "financialYear": "2023-24",
+  "source": "https://www.finances.gouv.qc.ca/department/public_finance/public_accounts/",
+  "totalProvincialSpending": 1,
+  "totalProvincialSpendingFormatted": "$1B",
+  "totalEmployees": 77844,
+  "ministries": [],
+  "generatedAt": "2025-06-23T08:00:06.275Z"
+}

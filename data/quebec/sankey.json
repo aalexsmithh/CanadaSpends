@@ -1,0 +1,709 @@
+{
+  "total": 151.53499999999997,
+  "spending": 151.53499999999997,
+  "revenue": 145.541,
+  "spending_data": {
+    "name": "Spending",
+    "children": [
+      {
+        "name": "Affaires Municipales et Habitation",
+        "children": [
+          {
+            "name": "Affaires Municipales et Habitation \u2192 Support for Departmental Activities",
+            "amount": 0.083094
+          },
+          {
+            "name": "Affaires Municipales et Habitation \u2192 Municipal Infrastructure Modernization",
+            "amount": 0.987302
+          },
+          {
+            "name": "Affaires Municipales et Habitation \u2192 Compensation in Lieu of Taxes and Support to Municipalities",
+            "amount": 1.231802
+          },
+          {
+            "name": "Affaires Municipales et Habitation \u2192 Development of the Regions and Territories",
+            "amount": 0.267517
+          },
+          {
+            "name": "Affaires Municipales et Habitation \u2192 Promotion and Development of Greater Montr\u00e9al",
+            "amount": 0.142507
+          },
+          {
+            "name": "Affaires Municipales et Habitation \u2192 Commission municipale du Qu\u00e9bec",
+            "amount": 0.011814
+          },
+          {
+            "name": "Affaires Municipales et Habitation \u2192 Housing",
+            "amount": 1.436045
+          },
+          {
+            "name": "Affaires Municipales et Habitation \u2192 Unreported",
+            "amount": 0.753919
+          }
+        ]
+      },
+      {
+        "name": "Agriculture, P\u00eacheries et Alimentation",
+        "children": [
+          {
+            "name": "Agriculture, P\u00eacheries et Alimentation \u2192 Bio-food Business Development and Food Quality",
+            "amount": 0.773799
+          },
+          {
+            "name": "Agriculture, P\u00eacheries et Alimentation \u2192 Government Bodies",
+            "amount": 0.45975
+          }
+        ]
+      },
+      {
+        "name": "Conseil du Tr\u00e9sor et Administration Gouvernementale",
+        "children": [
+          {
+            "name": "Conseil du Tr\u00e9sor et Administration Gouvernementale \u2192 Support for the Conseil du tr\u00e9sor",
+            "amount": 0.090095
+          },
+          {
+            "name": "Conseil du Tr\u00e9sor et Administration Gouvernementale \u2192 Support for Government Operations",
+            "amount": -0.079217
+          },
+          {
+            "name": "Conseil du Tr\u00e9sor et Administration Gouvernementale \u2192 Commission de la fonction publique",
+            "amount": 0.004656
+          },
+          {
+            "name": "Conseil du Tr\u00e9sor et Administration Gouvernementale \u2192 Retirement and Insurance Plans",
+            "amount": 0.499779
+          },
+          {
+            "name": "Conseil du Tr\u00e9sor et Administration Gouvernementale \u2192 Contingency Fund",
+            "amount": 0.0
+          },
+          {
+            "name": "Conseil du Tr\u00e9sor et Administration Gouvernementale \u2192 Support for Government Infrastructure",
+            "amount": 0.031698
+          },
+          {
+            "name": "Conseil du Tr\u00e9sor et Administration Gouvernementale \u2192 Promotion and Development of the Capitale-Nationale",
+            "amount": 0.101327
+          }
+        ]
+      },
+      {
+        "name": "Conseil Ex\u00e9cutif",
+        "children": [
+          {
+            "name": "Conseil Ex\u00e9cutif \u2192 Lieutenant-Governor's Office",
+            "amount": 0.000872
+          },
+          {
+            "name": "Conseil Ex\u00e9cutif \u2192 Support Services for the Premier and the Conseil ex\u00e9cutif",
+            "amount": 0.172626
+          },
+          {
+            "name": "Conseil Ex\u00e9cutif \u2192 Canadian Relations",
+            "amount": 0.016321
+          },
+          {
+            "name": "Conseil Ex\u00e9cutif \u2192 Relations with the First Nations and the Inuit",
+            "amount": 0.445267
+          },
+          {
+            "name": "Conseil Ex\u00e9cutif \u2192 Agriculture, P\u00eacheries et Alimentation",
+            "amount": 0.014066
+          },
+          {
+            "name": "Conseil Ex\u00e9cutif \u2192 High-speed Internet and Special Connectivity Projects",
+            "amount": 0.275244
+          }
+        ]
+      },
+      {
+        "name": "Culture et Communications",
+        "children": [
+          {
+            "name": "Culture et Communications \u2192 Management, Administration and Mission Support",
+            "amount": 0.110115
+          },
+          {
+            "name": "Culture et Communications \u2192 Support and Development of Culture Communications and Heritage",
+            "amount": 0.945442
+          },
+          {
+            "name": "Culture et Communications \u2192 Youth",
+            "amount": 0.059997
+          }
+        ]
+      },
+      {
+        "name": "Cybers\u00e9curit\u00e9 et Num\u00e9rique",
+        "children": [
+          {
+            "name": "Cybers\u00e9curit\u00e9 et Num\u00e9rique \u2192 Management and Administration",
+            "amount": 0.117009
+          },
+          {
+            "name": "Cybers\u00e9curit\u00e9 et Num\u00e9rique \u2192 Management of Specific Information Resources",
+            "amount": 0.045435
+          }
+        ]
+      },
+      {
+        "name": "\u00c9conomie, Innovation et \u00c9nergie",
+        "children": [
+          {
+            "name": "\u00c9conomie, Innovation et \u00c9nergie \u2192 Management and Administration",
+            "amount": 0.054247
+          },
+          {
+            "name": "\u00c9conomie, Innovation et \u00c9nergie \u2192 Economic Development",
+            "amount": 0.329614
+          },
+          {
+            "name": "\u00c9conomie, Innovation et \u00c9nergie \u2192 Economic Development Fund Interventions",
+            "amount": 0.658364
+          },
+          {
+            "name": "\u00c9conomie, Innovation et \u00c9nergie \u2192 Development of Science, Research and Innovation",
+            "amount": 0.405804
+          },
+          {
+            "name": "\u00c9conomie, Innovation et \u00c9nergie \u2192 Research and Innovation Bodies",
+            "amount": 0.247122
+          },
+          {
+            "name": "\u00c9conomie, Innovation et \u00c9nergie \u2192 Energy",
+            "amount": 0.029404
+          },
+          {
+            "name": "\u00c9conomie, Innovation et \u00c9nergie \u2192 Unreported",
+            "amount": 2.105445
+          }
+        ]
+      },
+      {
+        "name": "\u00c9ducation",
+        "children": [
+          {
+            "name": "\u00c9ducation \u2192 Administration",
+            "amount": 0.329587
+          },
+          {
+            "name": "\u00c9ducation \u2192 Support for Organizations",
+            "amount": 0.176699
+          },
+          {
+            "name": "\u00c9ducation \u2192 School Taxes - Fiscal Balancing Subsidy",
+            "amount": 1.488707
+          },
+          {
+            "name": "\u00c9ducation \u2192 Preschool, Primary and Secondary Education",
+            "amount": 18.157238
+          },
+          {
+            "name": "\u00c9ducation \u2192 Development of Recreation and Sports",
+            "amount": 0.287012
+          },
+          {
+            "name": "\u00c9ducation \u2192 Retirement Plans",
+            "amount": 1.228708
+          },
+          {
+            "name": "\u00c9ducation \u2192 Unreported",
+            "amount": -1.609951
+          }
+        ]
+      },
+      {
+        "name": "Emploi et Solidarit\u00e9 Sociale",
+        "children": [
+          {
+            "name": "Emploi et Solidarit\u00e9 Sociale \u2192 Governance, Administration and Client Services",
+            "amount": 0.564513
+          },
+          {
+            "name": "Emploi et Solidarit\u00e9 Sociale \u2192 Social Solidarity and Community Action",
+            "amount": 3.646542
+          },
+          {
+            "name": "Emploi et Solidarit\u00e9 Sociale \u2192 Employment",
+            "amount": 1.027319
+          },
+          {
+            "name": "Emploi et Solidarit\u00e9 Sociale \u2192 Unreported",
+            "amount": 0.489626
+          }
+        ]
+      },
+      {
+        "name": "Enseignement Sup\u00e9rieur",
+        "children": [
+          {
+            "name": "Enseignement Sup\u00e9rieur \u2192 Administration",
+            "amount": 0.463627
+          },
+          {
+            "name": "Enseignement Sup\u00e9rieur \u2192 Support for Bodies",
+            "amount": 0.050943
+          },
+          {
+            "name": "Enseignement Sup\u00e9rieur \u2192 Financial Assistance for Education and Incentive Scholarships",
+            "amount": 1.017987
+          },
+          {
+            "name": "Enseignement Sup\u00e9rieur \u2192 Higher Education",
+            "amount": 7.854078
+          },
+          {
+            "name": "Enseignement Sup\u00e9rieur \u2192 Retirement Plans",
+            "amount": 0.213541
+          },
+          {
+            "name": "Enseignement Sup\u00e9rieur \u2192 Unreported",
+            "amount": 0.875824
+          }
+        ]
+      },
+      {
+        "name": "Environnement, Lutte Contre les Changements Climatiques, Faune et Parcs",
+        "children": [
+          {
+            "name": "Environnement, Lutte Contre les Changements Climatiques, Faune et Parcs \u2192 Environmental and Wildlife Protection",
+            "amount": 0.568407
+          },
+          {
+            "name": "Environnement, Lutte Contre les Changements Climatiques, Faune et Parcs \u2192 Bureau d'audiences publiques sur l'environnement",
+            "amount": 0.00595
+          },
+          {
+            "name": "Environnement, Lutte Contre les Changements Climatiques, Faune et Parcs \u2192 Unreported",
+            "amount": 1.856643
+          }
+        ]
+      },
+      {
+        "name": "Famille",
+        "children": [
+          {
+            "name": "Famille \u2192 Planning, Research and Administration",
+            "amount": 0.238643
+          },
+          {
+            "name": "Famille \u2192 Assistance Measures for Families",
+            "amount": 0.158701
+          },
+          {
+            "name": "Famille \u2192 Childcare Services",
+            "amount": 3.794042
+          },
+          {
+            "name": "Famille \u2192 Public Curator",
+            "amount": 0.109679
+          },
+          {
+            "name": "Famille \u2192 Unreported",
+            "amount": 4.615935
+          }
+        ]
+      },
+      {
+        "name": "Finances",
+        "children": [
+          {
+            "name": "Finances \u2192 Management and Administration",
+            "amount": 0.040733
+          },
+          {
+            "name": "Finances \u2192 Economic, Taxation, Budgetary and Financial Activities",
+            "amount": 0.057531
+          },
+          {
+            "name": "Finances \u2192 Contributions, Bank Service Fees and Provisions for Transferring Appropriations",
+            "amount": 0.037406
+          },
+          {
+            "name": "Finances \u2192 Relations with English-speaking Quebecers",
+            "amount": 0.013825
+          },
+          {
+            "name": "Finances \u2192 Debt Service",
+            "amount": 6.809846
+          }
+        ]
+      },
+      {
+        "name": "Immigration, Francisation et Int\u00e9gration",
+        "children": [
+          {
+            "name": "Immigration, Francisation et Int\u00e9gration \u2192 Management and Support for Departmental Activities",
+            "amount": 0.078394
+          },
+          {
+            "name": "Immigration, Francisation et Int\u00e9gration \u2192 Immigration, Francization and Integration",
+            "amount": 0.517315
+          }
+        ]
+      },
+      {
+        "name": "Justice",
+        "children": [
+          {
+            "name": "Justice \u2192 Administration of Justice",
+            "amount": 0.705987
+          },
+          {
+            "name": "Justice \u2192 Judicial Activity",
+            "amount": 0.165956
+          },
+          {
+            "name": "Justice \u2192 Administrative Justice",
+            "amount": 0.023567
+          },
+          {
+            "name": "Justice \u2192 Compensation and Recognition",
+            "amount": 0.392012
+          },
+          {
+            "name": "Justice \u2192 Other Bodies Reporting to the Minister",
+            "amount": 0.222565
+          },
+          {
+            "name": "Justice \u2192 Criminal and Penal Prosecutions",
+            "amount": 0.226774
+          }
+        ]
+      },
+      {
+        "name": "Langue Fran\u00e7aise",
+        "children": [
+          {
+            "name": "Langue Fran\u00e7aise \u2192 French Language",
+            "amount": 0.064818
+          }
+        ]
+      },
+      {
+        "name": "Persons Appointed by the National Assembly",
+        "children": [
+          {
+            "name": "Persons Appointed by the National Assembly \u2192 The Public Protector",
+            "amount": 0.024389
+          },
+          {
+            "name": "Persons Appointed by the National Assembly \u2192 The Auditor General",
+            "amount": 0.043783
+          },
+          {
+            "name": "Persons Appointed by the National Assembly \u2192 Administration of the Electoral System",
+            "amount": 0.061321
+          },
+          {
+            "name": "Persons Appointed by the National Assembly \u2192 The Lobbyists Commissioner",
+            "amount": 0.006136
+          },
+          {
+            "name": "Persons Appointed by the National Assembly \u2192 The Ethics Commissioner",
+            "amount": 0.002075
+          },
+          {
+            "name": "Persons Appointed by the National Assembly \u2192 French Language Commissioner",
+            "amount": 0.001311
+          }
+        ]
+      },
+      {
+        "name": "Relations Rnternationales et Francophonie",
+        "children": [
+          {
+            "name": "Relations Rnternationales et Francophonie \u2192 Management and Administration",
+            "amount": 0.024326
+          },
+          {
+            "name": "Relations Rnternationales et Francophonie \u2192 International Affairs",
+            "amount": 0.123809
+          },
+          {
+            "name": "Relations Rnternationales et Francophonie \u2192 Status of Women",
+            "amount": 0.030356
+          }
+        ]
+      },
+      {
+        "name": "Ressources Naturelles et For\u00eats",
+        "children": [
+          {
+            "name": "Ressources Naturelles et For\u00eats \u2192 Management of Natural and Forest Resources",
+            "amount": 0.737866
+          }
+        ]
+      },
+      {
+        "name": "Sante et Services Sociaux",
+        "children": [
+          {
+            "name": "Sante et Services Sociaux \u2192 Coordination Functions",
+            "amount": 0.276319
+          },
+          {
+            "name": "Sante et Services Sociaux \u2192 Services to the Public",
+            "amount": 45.504918
+          },
+          {
+            "name": "Sante et Services Sociaux \u2192 Office des personnes handicap\u00e9es du Qu\u00e9bec",
+            "amount": 0.015698
+          },
+          {
+            "name": "Sante et Services Sociaux \u2192 R\u00e9gie de l'assurance maladie du Qu\u00e9bec",
+            "amount": 11.490676
+          },
+          {
+            "name": "Sante et Services Sociaux \u2192 Status of Seniors",
+            "amount": 0.034827
+          },
+          {
+            "name": "Sante et Services Sociaux \u2192 Unreported",
+            "amount": 3.677562
+          }
+        ]
+      },
+      {
+        "name": "S\u00e9curit\u00e9 Publique",
+        "children": [
+          {
+            "name": "S\u00e9curit\u00e9 Publique \u2192 Management and Administration",
+            "amount": 0.156977
+          },
+          {
+            "name": "S\u00e9curit\u00e9 Publique \u2192 Services of the S\u00fbret\u00e9 du Qu\u00e9bec",
+            "amount": 0.997252
+          },
+          {
+            "name": "S\u00e9curit\u00e9 Publique \u2192 Management of the Correctional System",
+            "amount": 0.651066
+          },
+          {
+            "name": "S\u00e9curit\u00e9 Publique \u2192 Police",
+            "amount": 0.302902
+          },
+          {
+            "name": "S\u00e9curit\u00e9 Publique \u2192 Scientific and Forensic Expertise",
+            "amount": 0.038942
+          },
+          {
+            "name": "S\u00e9curit\u00e9 Publique \u2192 Management and Oversight",
+            "amount": 0.060587
+          },
+          {
+            "name": "S\u00e9curit\u00e9 Publique \u2192 Public Safety and Fire Prevention",
+            "amount": 0.15376
+          }
+        ]
+      },
+      {
+        "name": "Tourisme",
+        "children": [
+          {
+            "name": "Tourisme \u2192 Management, Administration and Program Management",
+            "amount": 0.015838
+          },
+          {
+            "name": "Tourisme \u2192 Tourism Development",
+            "amount": 0.217837
+          },
+          {
+            "name": "Tourisme \u2192 Bodies Reporting to the Minister",
+            "amount": 0.235285
+          }
+        ]
+      },
+      {
+        "name": "Transports et Mobilit\u00e9 Durable",
+        "children": [
+          {
+            "name": "Transports et Mobilit\u00e9 Durable \u2192 Infrastructures and Transportation Systems",
+            "amount": 2.322508
+          },
+          {
+            "name": "Transports et Mobilit\u00e9 Durable \u2192 Administration and Corporate Services",
+            "amount": 0.445235
+          },
+          {
+            "name": "Transports et Mobilit\u00e9 Durable \u2192 Unreported",
+            "amount": 3.932257
+          }
+        ]
+      },
+      {
+        "name": "Travail",
+        "children": [
+          {
+            "name": "Travail \u2192 Labour",
+            "amount": 0.046889
+          }
+        ]
+      },
+      {
+        "name": "Debt Service",
+        "amount": 9.982
+      },
+      {
+        "name": "Unreported",
+        "amount": 0.125283
+      }
+    ]
+  },
+  "revenue_data": {
+    "name": "Revenue",
+    "children": [
+      {
+        "name": "Income and Property Taxes",
+        "children": [
+          {
+            "name": "Income and Property Taxes \u2192 Personal income tax",
+            "amount": 41.863
+          },
+          {
+            "name": "Income and Property Taxes \u2192 Contributions for health services",
+            "amount": 8.533
+          },
+          {
+            "name": "Income and Property Taxes \u2192 Corporate taxes",
+            "amount": 11.402
+          },
+          {
+            "name": "Income and Property Taxes \u2192 School property tax",
+            "amount": 1.15
+          }
+        ]
+      },
+      {
+        "name": "Consumption Taxes",
+        "children": [
+          {
+            "name": "Consumption Taxes \u2192 Sales",
+            "amount": 23.306
+          },
+          {
+            "name": "Consumption Taxes \u2192 Fuel",
+            "amount": 2.157
+          },
+          {
+            "name": "Consumption Taxes \u2192 Tobacco",
+            "amount": 0.912
+          },
+          {
+            "name": "Consumption Taxes \u2192 Alcoholic beverages",
+            "amount": 0.618
+          },
+          {
+            "name": "Consumption Taxes \u2192 Other",
+            "amount": 0.09
+          }
+        ]
+      },
+      {
+        "name": "Duties, Permits and Fees",
+        "children": [
+          {
+            "name": "Duties, Permits and Fees \u2192 Motor vehicles",
+            "amount": 1.744
+          },
+          {
+            "name": "Duties, Permits and Fees \u2192 Natural resources",
+            "amount": 1.594
+          },
+          {
+            "name": "Duties, Permits and Fees \u2192 Greenhouse gas emissions",
+            "amount": 1.549
+          },
+          {
+            "name": "Duties, Permits and Fees \u2192 Other",
+            "amount": 1.001
+          }
+        ]
+      },
+      {
+        "name": "Miscellaneous Revenue",
+        "children": [
+          {
+            "name": "Miscellaneous Revenue \u2192 Sales of goods and services",
+            "amount": 6.354
+          },
+          {
+            "name": "Miscellaneous Revenue \u2192 User contributions from the health and social services network",
+            "amount": 1.667
+          },
+          {
+            "name": "Miscellaneous Revenue \u2192 Income on accounts receivable and loans",
+            "amount": 1.784
+          },
+          {
+            "name": "Miscellaneous Revenue \u2192 Income on investments",
+            "amount": 0.829
+          },
+          {
+            "name": "Miscellaneous Revenue \u2192 Fines, forfeitures and recoveries",
+            "amount": 1.232
+          },
+          {
+            "name": "Miscellaneous Revenue \u2192 Third-party donations",
+            "amount": 1.004
+          },
+          {
+            "name": "Miscellaneous Revenue \u2192 Tuition fees",
+            "amount": 0.543
+          },
+          {
+            "name": "Miscellaneous Revenue \u2192 Transfers from entities other than the federal government",
+            "amount": 0.092
+          }
+        ]
+      },
+      {
+        "name": "Revenue from Government Enterprises",
+        "children": [
+          {
+            "name": "Revenue from Government Enterprises \u2192 Hydro-Qu\u00e9bec",
+            "amount": 2.027
+          },
+          {
+            "name": "Revenue from Government Enterprises \u2192 Soci\u00e9t des alcools du Qu\u00e9bec",
+            "amount": 1.428
+          },
+          {
+            "name": "Revenue from Government Enterprises \u2192 Loto-Quebec",
+            "amount": 1.508
+          },
+          {
+            "name": "Revenue from Government Enterprises \u2192 Investissement Qu\u00e9bec",
+            "amount": 0.121
+          },
+          {
+            "name": "Revenue from Government Enterprises \u2192 Other",
+            "amount": 0.157
+          }
+        ]
+      },
+      {
+        "name": "Federal Government Transfers",
+        "children": [
+          {
+            "name": "Federal Government Transfers \u2192 Equalization",
+            "amount": 14.037
+          },
+          {
+            "name": "Federal Government Transfers \u2192 Health transfers",
+            "amount": 8.714
+          },
+          {
+            "name": "Federal Government Transfers \u2192 Transfers for post-secondary education and other social programs",
+            "amount": 1.451
+          },
+          {
+            "name": "Federal Government Transfers \u2192 Other programs",
+            "amount": 6.674
+          }
+        ]
+      }
+    ]
+  }
+}
